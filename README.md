@@ -1,9 +1,7 @@
-# Hi, I'm Christina Le
+<img src="banner.svg" width="100%" alt="Hi, my name is Christina Le. I study Computer Engineering at Queen's and build software and hardware projects. 1st place, Programming Challenge, Queen's Engineering Competition 2026.">
 
-Computer Engineering student at Queen's University. I build software and hardware projects.
+<img src="coming-up.svg" width="100%" alt="Coming up: Ontario Engineering Competition in January 2027, QHacks 2027, Mac-a-thon 2027 and HerHack 2027.">
 
-## Coming up
+<img src="not-coding.svg" width="100%" alt="When I'm not coding, I'm a harpist, skier, fencer, gamer and foodie.">
 
-Ontario Engineering Competition, QHacks, Mac-a-thon and HerHack 2027
-
-[See more on my website](https://chrisum22.github.io)
+<a href="https://chrisum22.github.io"><img src="website.svg" width="100%" alt="See more on my website"></a>
